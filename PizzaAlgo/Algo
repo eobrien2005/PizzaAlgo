@@ -3,3 +3,8 @@ Then determine the best pizza joint
 Determine if they deliver or not
 Order the pizza
 Wait for it to be delivered OR pick it up and ENJOY
+
+IF it's the wrong pizza:
+    Call back and correct the order
+    Wait for the pizza
+    ENJOY BOTH PIZZAs
